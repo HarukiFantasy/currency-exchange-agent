@@ -10,6 +10,5 @@ wheels/
 .venv
 
 # Development files (not needed for distribution)
-main.py
 docs/
 PLAN.md
